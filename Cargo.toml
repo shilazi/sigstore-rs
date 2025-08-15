@@ -17,7 +17,7 @@ async-trait = "0.1.52"
 base64 = "0.13.0"
 lazy_static = "1.4.0"
 # TODO: go back to the officially release oci-distribution once these patches are released
-oci-distribution = { git = "https://github.com/krustlet/oci-distribution", rev = "0f717968093a5415f428503d741dedf24ea97948", default-features = false }
+oci-distribution = { git = "https://github.com/oras-project/rust-oci-client", rev = "c8d832e80e1b84d2de02c24b2c1ada82a9dcdde4", default-features = false }
 #oci-distribution = { version = "0.8.1", default-features = false }
 olpc-cjson = "0.1.1"
 pem = "1.0.2"
